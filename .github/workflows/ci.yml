@@ -18,7 +18,7 @@ jobs:
     name: Backend tests (pytest)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
       - name: Run tests
         run: uv run pytest -q
@@ -27,7 +27,7 @@ jobs:
     name: Frontend build (next build)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
         with:
           version: 10.5.1
